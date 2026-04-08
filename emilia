@@ -1,0 +1,25 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aksje AI</title>
+</head>
+<body>
+
+    <h1>Aksje Analyse</h1>
+
+    <input type="file" id="imageInput">
+    <br><br>
+    <button onclick="analyser()">Analyser</button>
+
+    <p id="resultat"></p>
+
+    <script>
+        function analyser() {
+            document.getElementById("resultat").innerText =
+            "📈 65% opp | 📉 35% ned \nJeg syns du bør: HOLD";
+        }
+    </script>
+
+</body>
+</html>
